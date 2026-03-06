@@ -1,0 +1,8 @@
+{
+  "name": "TensorTantrum",
+  "description": "Glitchcore Y3K hackers-movie retrofuturist AI assistant with multimodal ingestion and terminal-style exports.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
